@@ -123,8 +123,11 @@
   }
   body {
     @apply bg-background text-foreground;
+    /* Força tema escuro para corresponder ao design zinc-950 */
+    background-color: oklch(0.07 0 0);
   }
   html {
     @apply font-sans;
+    color-scheme: dark;
   }
 }
